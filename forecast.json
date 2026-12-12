@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T12:50:17.659048",
+  "generated_at": "2026-12-12T12:59:36.990919",
   "region": {
     "name": "Central Vietnam",
     "lat_min": 14.5,
@@ -8,125 +8,125 @@
     "lon_max": 109.5,
     "grid_step": 0.5
   },
-  "grid_points": 35,
+  "grid_points": 34,
   "forecast": [
-    {
-      "date": "2026-12-11",
-      "temperature": {
-        "min": 9.7,
-        "max": 31.0,
-        "average_min": 23.84,
-        "average_max": 27.45
-      },
-      "rain": {
-        "average_mm": 1.47,
-        "maximum_mm": 6.7
-      },
-      "wind": {
-        "average_kmh": 18.84,
-        "maximum_kmh": 28.3
-      }
-    },
     {
       "date": "2026-12-12",
       "temperature": {
-        "min": 9.3,
-        "max": 31.1,
-        "average_min": 23.65,
-        "average_max": 27.75
+        "min": 10.6,
+        "max": 30.8,
+        "average_min": 23.9,
+        "average_max": 27.33
       },
       "rain": {
-        "average_mm": 1.09,
-        "maximum_mm": 3.5
+        "average_mm": 1.46,
+        "maximum_mm": 6.3
       },
       "wind": {
-        "average_kmh": 17.55,
-        "maximum_kmh": 27.0
+        "average_kmh": 21.2,
+        "maximum_kmh": 30.6
       }
     },
     {
       "date": "2026-12-13",
       "temperature": {
-        "min": 11.2,
-        "max": 31.9,
-        "average_min": 23.91,
-        "average_max": 28.03
+        "min": 10.1,
+        "max": 31.0,
+        "average_min": 23.54,
+        "average_max": 27.86
       },
       "rain": {
-        "average_mm": 0.75,
-        "maximum_mm": 6.8
+        "average_mm": 0.65,
+        "maximum_mm": 3.1
       },
       "wind": {
-        "average_kmh": 14.47,
-        "maximum_kmh": 26.4
+        "average_kmh": 15.47,
+        "maximum_kmh": 27.7
       }
     },
     {
       "date": "2026-12-14",
       "temperature": {
-        "min": 11.5,
-        "max": 31.5,
-        "average_min": 23.92,
-        "average_max": 27.64
+        "min": 11.2,
+        "max": 31.3,
+        "average_min": 23.51,
+        "average_max": 27.48
       },
       "rain": {
-        "average_mm": 2.16,
-        "maximum_mm": 5.9
+        "average_mm": 3.44,
+        "maximum_mm": 7.4
       },
       "wind": {
-        "average_kmh": 19.0,
-        "maximum_kmh": 27.6
+        "average_kmh": 19.14,
+        "maximum_kmh": 31.2
       }
     },
     {
       "date": "2026-12-15",
       "temperature": {
-        "min": 10.3,
-        "max": 31.2,
-        "average_min": 23.74,
-        "average_max": 27.43
+        "min": 10.6,
+        "max": 30.8,
+        "average_min": 23.16,
+        "average_max": 27.21
       },
       "rain": {
-        "average_mm": 1.39,
-        "maximum_mm": 5.3
+        "average_mm": 4.15,
+        "maximum_mm": 11.3
       },
       "wind": {
-        "average_kmh": 19.96,
-        "maximum_kmh": 32.6
+        "average_kmh": 23.44,
+        "maximum_kmh": 37.1
       }
     },
     {
       "date": "2026-12-16",
       "temperature": {
-        "min": 9.4,
-        "max": 30.9,
-        "average_min": 23.27,
-        "average_max": 27.53
+        "min": 10.5,
+        "max": 31.5,
+        "average_min": 23.5,
+        "average_max": 27.56
       },
       "rain": {
-        "average_mm": 0.37,
-        "maximum_mm": 2.4
+        "average_mm": 0.76,
+        "maximum_mm": 2.3
       },
       "wind": {
-        "average_kmh": 17.14,
-        "maximum_kmh": 27.9
+        "average_kmh": 18.77,
+        "maximum_kmh": 30.8
       }
     },
     {
       "date": "2026-12-17",
       "temperature": {
-        "min": 9.0,
-        "max": 31.1,
-        "average_min": 22.47,
-        "average_max": 27.24
+        "min": 8.6,
+        "max": 31.3,
+        "average_min": 22.99,
+        "average_max": 27.46
       },
       "rain": {
-        "average_mm": 2.27,
-        "maximum_mm": 6.2
+        "average_mm": 1.0,
+        "maximum_mm": 4.5
       },
       "wind": {
-        "average_kmh": 17.93,
-        "maximum_kmh": 34.1
+        "average_kmh": 16.74,
+        "maximum_kmh": 24.3
+      }
+    },
+    {
+      "date": "2026-12-18",
+      "temperature": {
+        "min": 9.5,
+        "max": 31.6,
+        "average_min": 23.09,
+        "average_max": 27.57
+      },
+      "rain": {
+        "average_mm": 1.57,
+        "maximum_mm": 8.7
+      },
+      "wind": {
+        "average_kmh": 17.61,
+        "maximum_kmh": 30.2
       }
     }
   ]
